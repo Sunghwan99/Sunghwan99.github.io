@@ -30,6 +30,7 @@ This is a simple one-page academic homepage starter for GitHub Pages.
 ## Edit
 
 - Main content: `index.html`
+- BIT-LLM ICML project page: `bit-llm/index.html`
 - Visual style: `assets/style.css`
 - CV PDF: `files/Sunghwan_Lee_CV.pdf`
 
@@ -37,4 +38,4 @@ This is a simple one-page academic homepage starter for GitHub Pages.
 
 - The phone number from the CV was intentionally not included on the website for privacy.
 - Replace the `SL` avatar block with a profile photo later if needed.
-- Update links for Google Scholar, LinkedIn, OpenReview, project pages, and paper PDFs when they are ready.
+- Update links for Google Scholar, OpenReview, project pages, author LinkedIn profiles, and paper PDFs when they are ready.
